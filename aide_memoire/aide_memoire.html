@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Aide-mémoire — Dissertation finale — Éthique et politique</title>
+<style>
+  @page { size: letter; margin: 7mm 7mm 7mm 7mm; }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-size: 7.15pt;
+    line-height: 1.22;
+    color: #1a1a1a;
+    column-count: 3;
+    column-gap: 3mm;
+    column-fill: auto;
+  }
+  h1 {
+    column-span: all;
+    font-size: 9.5pt;
+    text-align: center;
+    padding: 1.2mm 0;
+    margin-bottom: 1.5mm;
+    background: #1a1a2e;
+    color: #fff;
+    letter-spacing: 0.3pt;
+    border-radius: 1mm;
+  }
+  .card {
+    break-inside: avoid;
+    border: 0.4pt solid #bbb;
+    border-radius: 1mm;
+    padding: 1.2mm 1.5mm;
+    margin-bottom: 1.6mm;
+    background: #fff;
+  }
+  .card h2 {
+    font-size: 8.2pt;
+    padding: 0.6mm 1mm;
+    margin: -1.2mm -1.5mm 0.8mm -1.5mm;
+    border-radius: 1mm 1mm 0 0;
+    color: #fff;
+  }
+  .card h2 .sub { font-weight: normal; font-size: 6.8pt; opacity: 0.92; }
+  .meth h2 { background: #1a1a2e; }
+  .kant h2 { background: #7b2d8b; }
+  .mill h2 { background: #1565c0; }
+  .hobbes h2 { background: #b71c1c; }
+  .rousseau h2 { background: #2e7d32; }
+  .rawls h2 { background: #e65100; }
+  .cmills h2 { background: #4e342e; }
+  .young h2 { background: #ad1457; }
+  .dk h2 { background: #00695c; }
+  .tools h2 { background: #37474f; }
+  .new h2 { background: #0d47a1; }
+  .thesis {
+    font-style: italic;
+    font-weight: bold;
+    margin-bottom: 0.6mm;
+    font-size: 7.5pt;
+  }
+  ul { list-style: none; margin-bottom: 0.6mm; }
+  li { padding-left: 2mm; text-indent: -2mm; margin-bottom: 0.2mm; }
+  li::before { content: "▪ "; color: #666; font-size: 5.5pt; }
+  .tagline { margin-bottom: 0.4mm; }
+  .tag {
+    display: inline-block;
+    font-weight: bold;
+    font-size: 6.4pt;
+    text-transform: uppercase;
+    letter-spacing: 0.2pt;
+    color: #fff;
+    background: #607d8b;
+    border-radius: 0.7mm;
+    padding: 0 0.8mm;
+    margin-right: 0.5mm;
+  }
+  .tag.use { background: #455a64; }
+  .tag.def { background: #2e7d32; }
+  .tag.att { background: #b71c1c; }
+  .tag.ex  { background: #e65100; }
+  .tag.lien{ background: #1565c0; }
+  .tag.piege{ background: #880e4f; }
+  table { width: 100%; border-collapse: collapse; margin-top: 0.4mm; }
+  th, td { border: 0.3pt solid #999; padding: 0.4mm 0.7mm; text-align: left; vertical-align: top; }
+  th { background: #eceff1; font-size: 6.8pt; }
+  .step { margin-bottom: 0.3mm; }
+  .step b { color: #1a1a2e; }
+  .duo {
+    break-inside: avoid;
+    border-left: 1.8pt solid #0d47a1;
+    background: #f4f7fb;
+    padding: 0.7mm 1mm;
+    margin-bottom: 0.9mm;
+    border-radius: 0 0.7mm 0.7mm 0;
+  }
+  .duo b.vs { color: #0d47a1; font-size: 7.6pt; }
+  .obj::before { content: "⚔ P2 : "; font-weight: bold; color: #b71c1c; }
+  .rep::before { content: "✔ P3 : "; font-weight: bold; color: #2e7d32; }
+  .obj, .rep { display: block; padding-left: 2mm; text-indent: -2mm; margin-top: 0.2mm; }
+  .phrase { margin-bottom: 0.35mm; padding-left: 2mm; text-indent: -2mm; }
+  .phrase b { color: #37474f; }
+  .check li::before { content: "☐ "; color: #1a1a2e; font-size: 6.5pt; }
+</style>
+</head>
+<body>
+
+<h1>AIDE-MÉMOIRE — DISSERTATION FINALE — ÉTHIQUE ET POLITIQUE 340-ESB-MO</h1>
+
+<div class="card meth">
+  <h2>MÉTHODOLOGIE</h2>
+  <div class="step"><b>Introduction (100-125 mots)</b></div>
+  <ul>
+    <li><b>Sujet amené :</b> thème + dilemme moral</li>
+    <li><b>Sujet posé :</b> question + thèse (position tranchée)</li>
+    <li><b>Sujet divisé :</b> annoncer les 3 arguments explicitement</li>
+  </ul>
+  <div class="step"><b>Développement — 3 § (~250 mots chacun)</b></div>
+  <ul>
+    <li><b>P1 :</b> argument principal (POUR)</li>
+    <li><b>P2 :</b> contre-argument / objection (NUANCE/CONTRE)</li>
+    <li><b>P3 :</b> réponse à l'objection + argument renforcé (POUR + synthèse)</li>
+  </ul>
+  <div class="step"><b>5 étapes par §</b></div>
+  <ul>
+    <li><b>① Énoncé :</b> idée précise, autonome — pas la thèse</li>
+    <li><b>② Explication :</b> logique interne, pourquoi/comment — étape la + dense</li>
+    <li><b>③ Auteur·e :</b> concept précis + lien avec l'argument</li>
+    <li><b>④ Exemple :</b> concret, illustratif (pas décoratif)</li>
+    <li><b>⑤ Conclusion :</b> ferme le §, rappelle la thèse</li>
+  </ul>
+  <div class="step"><b>Conclusion (75-100 mots)</b></div>
+  <ul><li>Rappel structure | Réponse finale | Ouverture</li></ul>
+  <div class="step"><b>Checklist</b></div>
+  <ul class="check">
+    <li>répondre à LA question | ne pas raconter la théorie → lier à l'argument</li>
+    <li>un auteur ≠ un seul argument | exemple concret à chaque §</li>
+    <li>transition entre § | pas de nouvel arg. en conclusion | revenir à la thèse</li>
+  </ul>
+</div>
+
+<div class="card kant">
+  <h2>KANT <span class="sub">— Déontologie</span></h2>
+  <div class="thesis">Agir par devoir, selon la loi morale universelle</div>
+  <ul>
+    <li><b>Bonne volonté :</b> seule chose bonne sans restriction</li>
+    <li><b>Devoir vs conforme au devoir :</b> motif compte, pas résultat</li>
+    <li><b>Impératif catégorique :</b> agis selon maxime universalisable</li>
+    <li><b>Humanité comme fin :</b> jamais traiter autrui uniquement comme moyen</li>
+    <li><b>Devoirs parfaits</b> (ne pas mentir) <b>vs imparfaits</b> (aider autrui)</li>
+  </ul>
+  <div class="tagline"><span class="tag use">→ Utiliser quand</span> justice, dignité, droits, discrimination, devoir moral</div>
+  <div class="tagline"><span class="tag def">Défend</span> universalité des droits, dignité humaine</div>
+  <div class="tagline"><span class="tag att">Attaque</span> conséquentialisme, utilitarisme (fin ne justifie pas moyens)</div>
+  <div class="tagline"><span class="tag ex">Exemples</span> <b>Ex1 :</b> torture suspect → interdit même pour sauver des vies. <b>Ex2 :</b> IA discriminatoire → viole dignité même si efficace</div>
+  <div class="tagline"><span class="tag lien">Liens</span> Oppose Mill (résultats vs devoir); complète Rawls (devoir de justice)</div>
+  <div class="tagline"><span class="tag piege">⚠ Pièges</span> ≠ conséquences. ≠ bonheur. Ne pas mélanger avec l'utilitarisme.</div>
+</div>
+
+<div class="card mill">
+  <h2>MILL <span class="sub">— Utilitarisme qualitatif</span></h2>
+  <div class="thesis">Plaisirs supérieurs, liberté, bonheur général</div>
+  <ul>
+    <li><b>Principe d'utilité :</b> action bonne = maximise le bonheur général (bien COLLECTIF, pas intérêt perso)</li>
+    <li><b>Qualité des plaisirs :</b> intellectuels &gt; corporels — la qualité prime sur la quantité</li>
+    <li><b>Juge compétent :</b> celui qui a expérimenté les deux peut juger</li>
+    <li><b>Liberté individuelle :</b> État intervient seulement si tort à autrui (principe du tort)</li>
+    <li><b>Bonheur général :</b> intérêt de chacun contribue au tout</li>
+  </ul>
+  <div class="tagline"><span class="tag use">→ Utiliser quand</span> liberté d'expression, droits, discrimination, qualité de vie, bien-être collectif</div>
+  <div class="tagline"><span class="tag def">Défend</span> liberté individuelle, épanouissement, plaisirs supérieurs</div>
+  <div class="tagline"><span class="tag att">Attaque</span> paternalisme, censure, restrictions arbitraires</div>
+  <div class="tagline"><span class="tag ex">Exemples</span> <b>Ex1 :</b> censure réseaux → viole liberté (principe du tort). <b>Ex2 :</b> éducation artistique → plaisirs supérieurs</div>
+  <div class="tagline"><span class="tag lien">Liens</span> S'oppose à Kant (résultats vs devoir); proche de Rawls sur la liberté</div>
+  <div class="tagline"><span class="tag piege">⚠ Pièges</span> ≠ égoïsme. Utilité = bonheur GÉNÉRAL. Principe du tort souvent mal appliqué.</div>
+</div>
+
+<div class="card hobbes">
+  <h2>HOBBES <span class="sub">— Contrat par peur</span></h2>
+  <div class="thesis">État de nature brutal → souverain absolu nécessaire</div>
+  <ul>
+    <li><b>État de nature :</b> guerre de tous contre tous, vie solitaire/brutale/courte</li>
+    <li><b>Peur :</b> moteur du contrat social</li>
+    <li><b>Contrat social :</b> cède liberté au souverain pour sécurité</li>
+    <li><b>Souverain absolu :</b> autorité indivisible, pas renversable | Loi = volonté du souverain</li>
+  </ul>
+  <div class="tagline"><span class="tag use">→ Utiliser quand</span> légitimité de l'État, ordre, sécurité, autorité, violence</div>
+  <div class="tagline"><span class="tag def">Défend</span> nécessité d'un État fort, ordre public</div>
+  <div class="tagline"><span class="tag att">Attaque</span> démocratie directe, anarchie, droits naturels illimités</div>
+  <div class="tagline"><span class="tag ex">Exemples</span> <b>Ex1 :</b> zones de non-droit → état de nature sans État. <b>Ex2 :</b> gouvernements autoritaires → Hobbes les justifie</div>
+  <div class="tagline"><span class="tag lien">Liens</span> S'oppose à Rousseau (humain mauvais vs bon); précède Rawls</div>
+  <div class="tagline"><span class="tag piege">⚠ Pièges</span> ≠ démocratie. ≠ droits de l'homme. Souverain sans devoirs envers sujets.</div>
+</div>
+
+<div class="card rousseau">
+  <h2>ROUSSEAU <span class="sub">— Bonté naturelle + volonté générale</span></h2>
+  <div class="thesis">Humain bon à l'origine, corrompu par société</div>
+  <ul>
+    <li><b>Bonté naturelle</b> + pitié naturelle</li>
+    <li><b>Amour de soi</b> (survie, sain) → <b>amour-propre</b> (comparaison, corruption)</li>
+    <li><b>Volonté générale :</b> bien commun ≠ somme des volontés particulières</li>
+    <li><b>Législateur :</b> propose les lois | <b>Liberté civile :</b> obéir à la loi qu'on s'est donnée</li>
+  </ul>
+  <div class="tagline"><span class="tag use">→ Utiliser quand</span> inégalités, citoyenneté, bien commun, démocratie, corruption</div>
+  <div class="tagline"><span class="tag def">Défend</span> bien commun, égalité, démocratie participative</div>
+  <div class="tagline"><span class="tag att">Attaque</span> inégalités économiques, individualisme, propriété non régulée</div>
+  <div class="tagline"><span class="tag ex">Exemples</span> <b>Ex1 :</b> lobbying → volonté particulière écrase générale. <b>Ex2 :</b> réseaux sociaux → amour-propre exacerbé</div>
+  <div class="tagline"><span class="tag lien">Liens</span> S'oppose à Hobbes; précède Rawls; critique l'utilitarisme</div>
+  <div class="tagline"><span class="tag piege">⚠ Pièges</span> ≠ liberté absolue. Volonté générale ≠ majorité. ≠ retour à la nature.</div>
+</div>
+
+<div class="card rawls">
+  <h2>RAWLS <span class="sub">— Justice comme équité</span></h2>
+  <div class="thesis">Principes justes choisis sous voile d'ignorance</div>
+  <ul>
+    <li><b>Position originelle :</b> délibération hypothétique</li>
+    <li><b>Voile d'ignorance :</b> ignorer position, talent, richesse</li>
+    <li><b>Biens primaires :</b> liberté, opportunités, revenus, estime</li>
+    <li><b>Principe 1 :</b> égale liberté | <b>Principe de différence :</b> inégalités justifiées si profitent aux + démunis</li>
+  </ul>
+  <div class="tagline"><span class="tag use">→ Utiliser quand</span> justice sociale, inégalités, redistribution, équité, discrimination systémique</div>
+  <div class="tagline"><span class="tag def">Défend</span> redistribution, équité, protection des plus vulnérables</div>
+  <div class="tagline"><span class="tag att">Attaque</span> méritocratie pure, inégalités non justifiées, exclusion</div>
+  <div class="tagline"><span class="tag ex">Exemples</span> <b>Ex1 :</b> impôt progressif → principe de différence. <b>Ex2 :</b> accès université groupes défavorisés</div>
+  <div class="tagline"><span class="tag lien">Liens</span> Prolonge Rousseau; complémentaire à Young (injustice structurelle)</div>
+  <div class="tagline"><span class="tag piege">⚠ Pièges</span> ≠ égalité parfaite. ≠ communisme. Le voile = outil théorique.</div>
+</div>
+
+<div class="card cmills">
+  <h2>CHARLES MILLS <span class="sub">— Contrat racial</span></h2>
+  <div class="thesis">Le contrat social est en réalité un contrat racial</div>
+  <ul>
+    <li><b>Contrat racial :</b> méta-accords entre Blancs → privilèges + exploitation non-Blancs</li>
+    <li><b>Sous-personnes :</b> non-Blancs = statut moral inférieur, civil subordonné</li>
+    <li><b>Pacte politique :</b> État racial protège avantages Blancs</li>
+    <li><b>Pacte moral :</b> règles morales s'appliquent différemment aux non-Blancs</li>
+    <li><b>Épistémologie de l'ignorance :</b> mécanisme actif d'amnésie/déformation → maintenir subordination</li>
+    <li><b>Miracle européen :</b> richesse Occident = colonisation + esclavage, pas mérite</li>
+    <li><b>État de nature :</b> assigné aux non-Blancs pour justifier colonisation</li>
+  </ul>
+  <div class="tagline"><span class="tag use">→ Utiliser quand</span> racisme systémique, discrimination, colonialisme, privilège blanc, injustice historique</div>
+  <div class="tagline"><span class="tag def">Défend</span> racisme structurel, remise en cause du contrat social classique, réparations</div>
+  <div class="tagline"><span class="tag att">Attaque</span> vision «neutre» du contrat social, mérite individuel, daltonisme racial</div>
+  <div class="tagline"><span class="tag ex">Exemples</span> <b>Ex1 :</b> profilage racial → pacte politique protège Blancs. <b>Ex2 :</b> écart richesse racial → miracle européen = mythe</div>
+  <div class="tagline"><span class="tag lien">Liens</span> Critique Hobbes/Rousseau/Rawls (contrats soi-disant universels). Complète Young + D&amp;K</div>
+  <div class="tagline"><span class="tag piege">⚠ Pièges</span> Épistémologie ignorance = active, pas passive. ≠ racisme individuel = racisme de structure.</div>
+</div>
+
+<div class="card young">
+  <h2>IRIS MARION YOUNG <span class="sub">— Oppression structurelle</span></h2>
+  <div class="thesis">Oppression plurielle, structurelle, vécue par groupes</div>
+  <ul>
+    <li><b>3 thèses :</b> plurielle / affecte groupes / structurelle</li>
+    <li><b>Groupe social :</b> expérience semblable, subi autant que choisi | ≠ Agrégation (a-pol.) | ≠ Association (volontaire)</li>
+    <li><b>Exploitation :</b> travail d'un groupe enrichit un autre</li>
+    <li><b>Marginalisation :</b> exclusion marché travail / vie sociale</li>
+    <li><b>Impuissance :</b> pas d'autorité, pas de développement, manque de respect</li>
+    <li><b>Impérialisme culturel :</b> norme dominante universalisée; minorité invisible + stéréotypée</li>
+    <li><b>Violence :</b> attaques systématiques tolérées → climat de peur</li>
+  </ul>
+  <div class="tagline"><span class="tag use">→ Utiliser quand</span> discrimination, inégalités, minorités, racisme, sexisme, exclusion</div>
+  <div class="tagline"><span class="tag def">Défend</span> oppression systémique, droits des minorités, représentation, inclusion</div>
+  <div class="tagline"><span class="tag att">Attaque</span> vision individualiste de l'injustice, méritocratie, égalité formelle</div>
+  <div class="tagline"><span class="tag ex">Exemples</span> <b>Ex1 :</b> femmes moins payées → exploitation + impuissance. <b>Ex2 :</b> Autochtones → marginalisation + impérialisme + violence</div>
+  <div class="tagline"><span class="tag lien">Liens</span> Complète Mills; prolonge Rawls; approfondit D&amp;K. S'oppose à vision individualiste.</div>
+  <div class="tagline"><span class="tag piege">⚠ Pièges</span> Impérialisme culturel ≠ colonialisme géopolitique. Groupe ≠ agrégation ≠ association. Oppression = sans intention.</div>
+</div>
+
+<div class="card dk">
+  <h2>DONALDSON &amp; KYMLICKA <span class="sub">— Citoyenneté animale</span></h2>
+  <div class="thesis">Les animaux comptent politiquement, pas juste moralement</div>
+  <ul>
+    <li><b>Theoriophobie :</b> peur/haine de la bête → justifie exclusion animaux</li>
+    <li><b>Théorie du vernis :</b> à tort → morale cache nature animale égoïste</li>
+    <li><b>Continuité évolutive :</b> comportements prosociaux partagés (empathie, coopération)</li>
+    <li><b>Statut moral :</b> souffrir → protection minimale | <b>Statut politique :</b> intégration + représentation</li>
+    <li><b>Rationalité non nécessaire</b> (enfants, déficiences cognitives) | Dépendance ≠ exclusion</li>
+    <li><b>Représentation indirecte :</b> tuteurs légaux | Citoyens domestiques / peuples sauvages / résidents liminaux</li>
+  </ul>
+  <div class="tagline"><span class="tag use">→ Utiliser quand</span> droits des animaux, éthique environnementale, qui compte politiquement</div>
+  <div class="tagline"><span class="tag def">Défend</span> élargissement communauté politique, représentation des êtres dépendants</div>
+  <div class="tagline"><span class="tag att">Attaque</span> anthropocentrisme, exclusion basée sur rationalité, exploitation animale</div>
+  <div class="tagline"><span class="tag ex">Exemples</span> <b>Ex1 :</b> élevage industriel → domination sans représentation. <b>Ex2 :</b> expérimentation animale → statut moral sans statut politique</div>
+  <div class="tagline"><span class="tag lien">Liens</span> Prolonge Rawls (position originelle élargie); complète Young (qui compte?)</div>
+  <div class="tagline"><span class="tag piege">⚠ Pièges</span> ≠ droit de vote → représentation INDIRECTE. Statut moral ≠ statut politique.</div>
+</div>
+
+<div class="card new">
+  <h2>CONFRONTATIONS PRÊTES À L'EMPLOI <span class="sub">— pour P2 (objection) et P3 (réponse)</span></h2>
+  <div class="duo">
+    <b class="vs">Kant vs Mill — devoir vs conséquences</b>
+    <span class="obj">un utilitariste objecterait que refuser de violer un principe (mentir, contraindre) peut produire plus de malheur : ce qui compte, c'est le bonheur général.</span>
+    <span class="rep">Kant répond que sacrifier la dignité d'une personne pour un résultat la traite comme un simple moyen; un droit qui cède au calcul n'est plus un droit.</span>
+  </div>
+  <div class="duo">
+    <b class="vs">Mill vs Kant — liberté vs devoir rigide</b>
+    <span class="obj">Kant objecterait qu'une action n'est morale que par devoir universalisable, peu importe le bien-être produit.</span>
+    <span class="rep">Mill répond qu'une morale aveugle aux conséquences peut nuire concrètement; tant qu'il n'y a pas de tort à autrui, l'individu reste souverain sur lui-même.</span>
+  </div>
+  <div class="duo">
+    <b class="vs">Hobbes vs Rousseau — nature humaine</b>
+    <span class="obj">Hobbes objecterait que sans autorité forte, c'est la guerre de tous contre tous : la sécurité prime sur l'égalité.</span>
+    <span class="rep">Rousseau répond que l'humain est bon à l'origine : c'est la société inégalitaire qui corrompt; la solution est la volonté générale, pas un souverain absolu.</span>
+  </div>
+  <div class="duo">
+    <b class="vs">Rawls vs Hobbes — justice vs sécurité</b>
+    <span class="obj">un hobbesien objecterait que l'État existe pour l'ordre et la protection de la propriété, pas pour redistribuer.</span>
+    <span class="rep">Rawls répond que sous le voile d'ignorance, personne n'accepterait un ordre qui l'abandonne s'il naît démuni : la stabilité exige l'équité.</span>
+  </div>
+  <div class="duo">
+    <b class="vs">Mills vs Rawls — contrat idéal vs réel</b>
+    <span class="obj">Mills objecterait que le contrat «universel» de Rawls ignore l'histoire réelle : le contrat effectif fut racial et exclut des groupes entiers.</span>
+    <span class="rep">réponse possible : le voile d'ignorance, appliqué honnêtement (en incluant la «race»), donne raison à Mills et exige des réparations structurelles.</span>
+  </div>
+  <div class="duo">
+    <b class="vs">Young vs méritocratie / égalité formelle</b>
+    <span class="obj">on objecterait que les lois sont égales pour tous : chacun réussit selon son mérite individuel.</span>
+    <span class="rep">Young répond que l'oppression est structurelle et sans intention : exploitation, marginalisation et impérialisme culturel persistent malgré l'égalité formelle.</span>
+  </div>
+  <div class="duo">
+    <b class="vs">D&amp;K vs anthropocentrisme</b>
+    <span class="obj">on objecterait que la politique exige rationalité et réciprocité, donc exclut les animaux.</span>
+    <span class="rep">D&amp;K répondent que ce critère exclurait aussi enfants et personnes avec déficiences : la dépendance appelle la représentation indirecte, pas l'exclusion.</span>
+  </div>
+</div>
+
+<div class="card new">
+  <h2>TRANSITIONS &amp; RÉFUTATION <span class="sub">— phrases à insérer telles quelles</span></h2>
+  <div class="phrase"><b>P1 → P2 :</b> «Toutefois, cette position n'est pas sans faille; on pourrait objecter que...»</div>
+  <div class="phrase"><b>Introduire l'objection :</b> «Certes, du point de vue de [auteur], il semble que...»</div>
+  <div class="phrase"><b>P2 → P3 :</b> «Bien que cette objection soit sérieuse, elle repose sur une prémisse contestable.»</div>
+  <div class="phrase"><b>Réfuter :</b> «Cette critique néglige cependant [concept], car...» / «Or, ce raisonnement confond X et Y...»</div>
+  <div class="phrase"><b>Concéder puis renverser :</b> «Il faut accorder que... ; il n'en demeure pas moins que...»</div>
+  <div class="phrase"><b>Renforcer en P3 :</b> «Mieux encore, [2e auteur] montre que...» — croiser deux auteurs = synthèse forte</div>
+  <div class="phrase"><b>Fermer un § :</b> «En somme, puisque [démonstration], il s'ensuit que [rappel thèse].»</div>
+  <div class="phrase"><b>Ouverture (conclusion) :</b> élargir à un enjeu voisin (IA, climat, animaux) SANS nouvel argument</div>
+</div>
+
+<div class="card tools">
+  <h2>TABLEAU COMPARATIF</h2>
+  <table>
+    <tr><th>Auteur</th><th>Valeur centrale</th><th>Question clé</th><th>Défend</th></tr>
+    <tr><td><b>Kant</b></td><td>Devoir/Dignité</td><td>Est-ce universel?</td><td>Droits absolus</td></tr>
+    <tr><td><b>Mill</b></td><td>Liberté/qualité</td><td>Respecte la liberté?</td><td>Liberté, droits</td></tr>
+    <tr><td><b>Hobbes</b></td><td>Sécurité</td><td>Ordre ou chaos?</td><td>Autorité de l'État</td></tr>
+    <tr><td><b>Rousseau</b></td><td>Bien commun</td><td>Sert la vol. générale?</td><td>Égalité, démocratie</td></tr>
+    <tr><td><b>Rawls</b></td><td>Équité</td><td>Juste sous voile?</td><td>Justice sociale</td></tr>
+    <tr><td><b>Mills C.</b></td><td>Anti-racisme</td><td>Qui bénéficie?</td><td>Inégalités raciales</td></tr>
+    <tr><td><b>Young</b></td><td>Anti-oppression</td><td>Qui est exclu?</td><td>Minorités</td></tr>
+    <tr><td><b>D&amp;K</b></td><td>Inclusion polit.</td><td>Qui compte?</td><td>Animaux, dépendants</td></tr>
+  </table>
+</div>
+
+<div class="card tools">
+  <h2>LIENS RAPIDES</h2>
+  <ul>
+    <li><b>Justice/équité</b> → Rawls | <b>Devoir/dignité</b> → Kant | <b>Bonheur/liberté</b> → Mill</li>
+    <li><b>Sécurité</b> → Hobbes | <b>Bien commun</b> → Rousseau</li>
+    <li><b>Racisme structurel</b> → Mills | <b>Oppression</b> → Young | <b>Animaux</b> → D&amp;K</li>
+    <li><b>Inégalités</b> → Rawls + Young | <b>Contrat social</b> → Hobbes/Rousseau/Rawls/Mills</li>
+    <li><b>Qui compte?</b> → Young + D&amp;K + Mills | <b>Discrimination</b> → Mills + Young + Rawls</li>
+  </ul>
+</div>
+
+<div class="card tools">
+  <h2>PIÈGES D'EXAMEN</h2>
+  <ul>
+    <li><b>Groupe social ≠ agrégation (a-pol.) ≠ association (volontaire)</b> — Young</li>
+    <li><b>Épistémologie de l'ignorance = active, pas accidentelle</b> — Mills</li>
+    <li><b>Impérialisme culturel ≠ colonialisme géopolitique</b> — Young</li>
+    <li><b>D&amp;K ≠ droit de vote</b> → représentation indirecte</li>
+    <li><b>Kant ≠ conséquences</b> — motif/devoir, pas résultat</li>
+    <li><b>Utilitarisme ≠ intérêt personnel</b> — bien COLLECTIF — Mill</li>
+    <li><b>Rawls ≠ égalité parfaite</b> — inégalités OK si profitent aux + démunis</li>
+    <li><b>Hobbes ≠ démocratie</b> — souverain absolu sans devoirs envers sujets</li>
+    <li><b>Rousseau ≠ liberté absolue</b> — liberté civile = obéir à la loi commune</li>
+    <li><b>Agir par devoir ≠ conformément au devoir</b> — Kant : motif, pas action</li>
+    <li><b>Statut moral ≠ statut politique</b> — D&amp;K : souffrir ≠ représentation</li>
+    <li><b>Oppression structurelle = sans intention nécessaire</b> — Young</li>
+    <li><b>Contrat racial = structure, pas racisme individuel</b> — Mills</li>
+  </ul>
+</div>
+
+<div class="card tools">
+  <h2>FORMULES CLÉS</h2>
+  <div class="phrase"><b>Énoncé :</b> [Sujet] devrait/est... car [raison directe].</div>
+  <div class="phrase"><b>Explication :</b> En effet,... ce mécanisme implique que... / ce qui crée une situation où...</div>
+  <div class="phrase"><b>Lien auteur :</b> Comme le démontre [auteur], le concept de [X] s'applique ici car...</div>
+  <div class="phrase"><b>Exemple :</b> À titre d'illustration, [cas concret] montre concrètement que...</div>
+  <div class="phrase"><b>Conclusion § :</b> En somme, puisque [démonstration], il s'ensuit que [rappel thèse].</div>
+</div>
+
+</body>
+</html>
